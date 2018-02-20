@@ -4,9 +4,8 @@ The goal of this project is to create an open-source library for extracting data
 
 ## Roadmap / Goals
 - Separated logic to allow for more modular development of reporting types
-   - This would involve removal of specific SQL/Plist parsing from the `iphone_backup.js` module and into each report that actually uses the data. 
 - Different reporting formats: `csv`, `plain text`, etc.
-- Extraction of more types of data
+- Extraction of more types of data types from different aps
 - Improved messages extraction
 - Early iOS support (~iOS 4)
 - Early iOS manifest support (iOS 9 and newer).
