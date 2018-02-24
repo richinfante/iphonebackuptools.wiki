@@ -1,4 +1,9 @@
 The project's currently split into two components:
+- Main Entrypoint:
+    - `tools/index.js`
+    - Responsible for parsing arguments and executing reports.
+- Formatters - Format output
+    - `tools/formatters/*.js`
 - Reporting - individual report types
     - `tools/reports/*.js`
     - Responsible for querying the extractor and extracting data.
