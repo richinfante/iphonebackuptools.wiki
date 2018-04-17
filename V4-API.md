@@ -1,7 +1,7 @@
-__Note: API v3 is currently in development, and is on branch `feature/report-groups`__
+__Note: API v4 is currently in development, and is on branch `feature/report-groups`__
 
 ## Running as an external module
-To read more about the design decisions that went into v3, read [here](Report-v3-Note)
+To read more about the design decisions that went into v4, read [here](Report-v4-Note)
 
 Currently, the only exported function is the `run()` function, documented below. It returns a promise, which then resolves
 ```js
@@ -61,7 +61,7 @@ module.exports = {
   /**
    * The reporting API version. This should be set to 3.
    */
-  version: 3,
+  version: 4,
 
   /**
    * Report name. This should match the nesting found in the reports.js file.
@@ -79,7 +79,7 @@ module.exports = {
   requiresBackup: true,
 
   /**
-   * Run on a v3 lib / backup object.
+   * Run on a v4 lib / backup object.
    * The run() function must return a promise, which always resolves to valid data.
    * If the files aren't in the backup or aren't formatted in a known way, we reject
    * and print the error message for the user.
