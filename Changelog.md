@@ -1,0 +1,7 @@
+- 3.1
+  - v3 Reporting format
+  - Module API - run reports modularly from another js project
+  - Report groupings
+  - Improved compatibility for reports that relied on newer manifest databases
+- 3.0
+  - New reporting functionality to better support development of features

@@ -6,7 +6,11 @@ This snippet will export all of the files in the backup.
 The top-level folders that are exported correspond to the individual app domains that are included in the backup.
 
 ```bash
+# V3.1+
+ibackuptool -b $UDID -r 'backup.files' --extract EXPORTED/
+
+# old versions
 ibackuptool -b $UDID -r manifest --extract EXPORTED/
 ```
 
-Once a file is identified to contain data, a function can be created for extracting it inside of the `iphone_backup.js` file.
+From that point, you should be able to interact with the raw files in the backup using their usual tools. For many of the dataases in the backups, the `sqlite3` tool will often read and interact with them.

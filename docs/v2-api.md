@@ -1,4 +1,4 @@
-# Example Report
+# V2 API - Example Report
 This is an example of a reporting module. It fetches, formats, and returns data which can be exported to a file or printed depending on user-configured settings.
 
 For examples on interacting with backups and generating new report data, see the `tools/util/iphone_backup.js` file.
