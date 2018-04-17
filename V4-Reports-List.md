@@ -1,0 +1,57 @@
+These are accessed using dot notation. for example: `backup.status` or `phone.calls`. 
+
+- backups
+  - list: List of all backups
+- backup
+  - status: Gets a backup's status
+  - manifest: Gets a backup's manifest plist
+  - info: Gets a backup's info
+  - files: Gets a backup's info
+- phone
+  - calls: List all call records contained in the backup.
+  - calls_statistics: Get statistics about all calls
+  - address_book: List all address book records contained in the backup.
+  - speed_dial: Show Speed dial contact information
+  - voicemail: List all or extract voicemails on device
+- notes: List all iOS notes
+- camera
+  - locations: List all photo geotag's GPS locations
+- calendar
+  - events: List all calendar entries
+- messages
+  - all: List all SMS and iMessage conversations, nesting items. This may be SLOW, it is recommended you use a JSON formatter along with this.
+  - conversations: List all SMS and iMessage conversations
+  - messages: List all SMS and iMessage messages in a conversation
+  - conversations_full [deprecated]: List all SMS and iMessage conversations and their messages (dump only)
+- safari
+  - history: List all web history
+  - bookmarks: List all Safari bookmarks
+  - open_tabs: List open Safari tabs when backup was made
+  - recent_searches: Show Safari recent searches
+  - cookies: List all iOS cookies
+- system
+  - wifi: List associated wifi networks and their usage information
+  - bluetooth_devices: List known bluetooth devices
+  - pushstore: List pushstore contents
+  - apps: List all installed applications and container IDs.
+  - geofences: List local geofences used for triggers
+- facebook
+  - profile: Show Facebook Messenger user id
+  - messenger
+    - friends: Show Facebook Messenger friends
+- instagram
+  - profile: Show Instagram profile/user data
+  - recent_searches: Show Instagram recent searches coded data
+  - following_users_coded: Show Instagram following users coded data
+  - fb_friends: Show Instagram and Facebook friends data
+- gmail
+  - accounts: Show Gmail account(s) information
+  - shared_contacts: Show Gmail account(s) shared contacts information
+- spotify: List associated Spotify account and its usage information
+- waze
+  - favorites: List Waze app favorite places
+  - places: List Waze app places
+  - recents: List Waze app recent destinations
+- skype
+  - accounts: Show Skype accounts
+  - calls: Show Skype calls
