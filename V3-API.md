@@ -1,7 +1,7 @@
 __Note: API v3 is currently in development, and is on branch `feature/report-groups`__
 
 ## Running as an external module
-To read more about the design decisions that went into v3, read [here](/docs/Report-v3-Note.md)
+To read more about the design decisions that went into v3, read [here](Report-v3-Note)
 
 Currently, the only exported function is the `run()` function, documented below. It returns a promise, which then resolves
 ```js
