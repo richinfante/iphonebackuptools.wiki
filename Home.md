@@ -5,4 +5,4 @@ This provides much needed functionality to allow for recovery of lost pictures, 
 - V3 API docs are located [here](V3-API) __(note: v3 is not yet available in master)__
 - V2 API docs are located [here](V2-API)
 
-- Reverse engineering notes are [here](/richinfante/iphonebackuptools/wiki/Reverse-Engineering.md)
+- Reverse engineering notes are [here](Reverse-Engineering)
