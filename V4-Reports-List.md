@@ -1,4 +1,4 @@
-These are accessed using dot notation. for example: `backups.list`, `backup.status` or `phone.calls`. 
+__Each report's associated online documentation can by clicking it's name.__
 
 - Backups
    - [backup.list](%5Bv4%5D-backups.list): List of all backups
