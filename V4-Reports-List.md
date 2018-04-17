@@ -1,6 +1,6 @@
 These are accessed using dot notation. for example: `backups.list`, `backup.status` or `phone.calls`. 
 
-- [backup.list]([v4]-backup.list-report): List of all backups
+- [backup.list](%5Bv4%5D-backups.list-report): List of all backups
 - backup
   - status: Gets a backup's status
   - manifest: Gets a backup's manifest plist
