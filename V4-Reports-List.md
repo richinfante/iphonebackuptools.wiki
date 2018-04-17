@@ -1,11 +1,19 @@
 These are accessed using dot notation. for example: `backups.list`, `backup.status` or `phone.calls`. 
 
-- [backup.list](%5Bv4%5D-backups.list-report): List of all backups
-- backup
-  - status: Gets a backup's status
-  - manifest: Gets a backup's manifest plist
-  - info: Gets a backup's info
-  - files: Gets a backup's info
+- Backups
+   - [backup.list](%5Bv4%5D-backups.list): List of all backups
+
+- Backups
+   - [backup.status](%5Bv4%5D-backup.status): Gets a backup's status
+   - [backup.manifest](%5Bv4%5D-backup.manifest): Gets a backup's manifest plist
+   - [backup.info](%5Bv4%5D-backup.info): Gets a backup's info
+   - [backup.files](%5Bv4%5D-backup.files): Gets a backup's files list
+- System
+  - [system.wifi](%5Bv4%5D-system.wifi): List associated wifi networks and their usage information
+  - [system.bluetooth_devices](%5Bv4%5D-system.bluetooth_devices): List known bluetooth devices
+  - [system.pushstore](%5Bv4%5D-system.pushstore): List pushstore contents
+  - [system.apps](%5Bv4%5D-system.apps): List all installed applications and container IDs.
+  - [system.geofences](%5Bv4%5D-system.geofences): List local geofences used for triggers
 - phone
   - calls: List all call records contained in the backup.
   - calls_statistics: Get statistics about all calls
@@ -28,12 +36,7 @@ These are accessed using dot notation. for example: `backups.list`, `backup.stat
   - open_tabs: List open Safari tabs when backup was made
   - recent_searches: Show Safari recent searches
   - cookies: List all iOS cookies
-- system
-  - wifi: List associated wifi networks and their usage information
-  - bluetooth_devices: List known bluetooth devices
-  - pushstore: List pushstore contents
-  - apps: List all installed applications and container IDs.
-  - geofences: List local geofences used for triggers
+
 - facebook
   - profile: Show Facebook Messenger user id
   - messenger
