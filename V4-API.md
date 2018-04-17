@@ -100,6 +100,34 @@ module.exports = {
         }
       }])
     })
+
+
+  /* lib exposes two properties:
+  
+   - lib.run(reportName, params)
+     This allows us to run other reports such as getting file lists in the backup, etc.
+  
+   - lib.base
+     This is the base path for where backups are stored on the system.
+   */
+
+   /*
+     the backup object exposes a few different properties:
+   
+   - backup.id (backup id string)
+   - backup.base (same as lib.base)
+   - backup.path (root directory of the backup)
+
+   - backup.getFileID(path, domain)
+     This derives a file's id from the path, domain.
+
+   - backup.getFileName(fileID)
+     get the local filesystem path to a backup file given an ID.
+     this does lookups to find it.
+
+   - backup.openDatabase(fileID)
+     returns a promise with the sqlite3 database object.
+   */
   },
 
   /**
