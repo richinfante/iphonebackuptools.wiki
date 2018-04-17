@@ -2,7 +2,7 @@ The goal of this project is to create an open-source library for extracting data
 
 This provides much needed functionality to allow for recovery of lost pictures, sms conversations, and more which exist inside of an iOS Backup.
 
-- V3 API docs are located [here](/richinfante/iphonebackuptools/wiki/v3-api) __(note: v3 is not yet available in master)__
-- V2 API docs are located [here](/richinfante/iphonebackuptools/wiki/v2-api)
+- V3 API docs are located [here](V3-API) __(note: v3 is not yet available in master)__
+- V2 API docs are located [here](V2-API)
 
 - Reverse engineering notes are [here](/richinfante/iphonebackuptools/wiki/Reverse-Engineering.md)
