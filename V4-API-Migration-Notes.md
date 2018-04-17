@@ -6,7 +6,8 @@ It is relatively simply to migrate an old report to v4. There are a few major ch
 - v4 Reports can be run as sub-reports, using the `lib.run()` function.
 - file lookup APIs have been slightly been renamed for ease of use.
 
-- There are examples of the new report module format [in the _example.js report](https://github.com/richinfante/iphonebackuptools/blob/feature/report-groups/tools/reports/_example.js), as well as [on the wiki](V4-API)
+## v4 Report Examples
+There are examples of the new report module format [in the _example.js report](https://github.com/richinfante/iphonebackuptools/blob/feature/report-groups/tools/reports/_example.js), as well as [on the wiki](V4-API)
 
 ## Steps
 #### 1. Copy the old `formatter.columns` declaration to the main module, exporting it as `output`. All these properties should follow JavaScript `camelCase` naming conventions wherever possible.
