@@ -1,4 +1,4 @@
-These are accessed using dot notation. for example: `backup.status` or `phone.calls`. 
+These are accessed using dot notation. for example: `backups.list`, `backup.status` or `phone.calls`. 
 
 - backups
   - list: List of all backups
