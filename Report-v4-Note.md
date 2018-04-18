@@ -1,5 +1,4 @@
 # V4 Reporting
-This is an example of a reporting module. It fetches, formats, and returns data which can be exported to a file or printed depending on user-configured settings.
 
 As the different available reports have grown in number, it's become apparent that organizing them by name in a single directory will eventuall become impractical. To solve this, a nested structure has been implemented such that we can run an entire group of reports, such as `safari.*`, but also have the ability to run an individual report about cookies, for example: `safari.cookies`.
 
@@ -19,4 +18,4 @@ bt.run('backups.list')
   })
 ```
 
-For more usage examples, see the API doc [docs/api.md](/docs/api.md)
+For more usage examples, see the Usage docs [As a Module](As-A-Module) and [As a CLI Tool](As-A-CLI-Tool)
