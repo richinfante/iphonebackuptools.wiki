@@ -19,7 +19,7 @@ __Each report's associated online documentation can by clicking it's name.__
 - phone
   - [phone.calls](%5Bv4%5D-phone.calls): List all call records contained in the backup.
   - [phone.calls_statistics](%5Bv4%5D-phone.calls_statistics): Get statistics about all calls
-  - address_book: List all address book records contained in the backup.
+  - [phone.address_book](%5Bv4%5D-phone.address_book): List all address book records contained in the backup.
   - speed_dial: Show Speed dial contact information
   - voicemail: List all or extract voicemails on device
 - notes: List all iOS notes
