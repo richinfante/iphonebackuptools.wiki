@@ -6,7 +6,7 @@ This report gets information about safari cookies
 
 ```js
 {
-  domain: String, // App domain the bookmark is in. (each app has a separate safari context).
+  domain: String, // App domain the cookie is in. (each app has a separate safari context).
   url: String, // Web domain the cookie is attached to
   path: String, // Cookie path
   value: String, // Cookie value
