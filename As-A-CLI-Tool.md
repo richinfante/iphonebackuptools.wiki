@@ -18,7 +18,7 @@ You can also provide a comma separated list of reports to generate. Additionally
 ibackuptool -b $UDID --report 'phone.*,system.wifi'
 
 # Report all possible
-ibackuptool -b $UDID --report all
+ibackuptool -b $UDID --report '*'
 ```
 
 ### Reporting formats
