@@ -2,3 +2,4 @@
 - [Report Docs](V4-Reports-List)
 - [Reverse Enginering Notes](Reverse-Engineering)
 - [As a Module](As-A-Module)
+- [As a CLI tool](As-A-CLI-Tool)
