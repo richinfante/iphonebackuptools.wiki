@@ -17,8 +17,8 @@ __Each report's associated online documentation can by clicking it's name.__
   - [system.apps](%5Bv4%5D-system.apps): List all installed applications and container IDs.
   - [system.geofences](%5Bv4%5D-system.geofences): List local geofences used for triggers
 - phone
-  - calls: List all call records contained in the backup.
-  - calls_statistics: Get statistics about all calls
+  - [phone.calls](%5Bv4%5D-phone.calls): List all call records contained in the backup.
+  - [phone.calls_statistics](%5Bv4%5D-phone.calls_statistics): Get statistics about all calls
   - address_book: List all address book records contained in the backup.
   - speed_dial: Show Speed dial contact information
   - voicemail: List all or extract voicemails on device
