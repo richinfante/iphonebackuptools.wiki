@@ -16,29 +16,31 @@ __Each report's associated online documentation can by clicking it's name.__
   - [system.pushstore](%5Bv4%5D-system.pushstore): List pushstore contents
   - [system.apps](%5Bv4%5D-system.apps): List all installed applications and container IDs.
   - [system.geofences](%5Bv4%5D-system.geofences): List local geofences used for triggers
-- phone
+- Phone
   - [phone.calls](%5Bv4%5D-phone.calls): List all call records contained in the backup.
   - [phone.calls_statistics](%5Bv4%5D-phone.calls_statistics): Get statistics about all calls
   - [phone.address_book](%5Bv4%5D-phone.address_book): List all address book records contained in the backup.
   - [phone.speed_dial](%5Bv4%5D-phone.speed_dial): Show Speed dial contact information
   - [phone.voicemail](%5Bv4%5D-phone.voicemail): List all or extract voicemails on device
-- [notes](%5Bv4%5D-notes): List all iOS notes
-- photos
+- Notes
+  - [notes](%5Bv4%5D-notes): List all iOS notes
+- Photos
   - [photos.locations](%5Bv4%5D-photos.locations): List all photo geotag's GPS locations
-- calendar
+- Calendar
   - events: List all calendar entries
-- messages
+- Messages
   - all: List all SMS and iMessage conversations, nesting items. This may be SLOW, it is recommended you use a JSON formatter along with this.
   - conversations: List all SMS and iMessage conversations
   - messages: List all SMS and iMessage messages in a conversation
   - conversations_full [deprecated]: List all SMS and iMessage conversations and their messages (dump only)
-- safari
+- Safari
   - history: List all web history
   - bookmarks: List all Safari bookmarks
   - open_tabs: List open Safari tabs when backup was made
   - recent_searches: Show Safari recent searches
   - cookies: List all iOS cookies
 
+### Third-party reports (non-apple)
 - facebook
   - profile: Show Facebook Messenger user id
   - messenger
