@@ -34,11 +34,11 @@ __Each report's associated online documentation can by clicking it's name.__
   - [messages.messages](%5Bv4%5D-messages.messages): List all SMS and iMessage messages in a conversation
   - messages.conversations_full [deprecated]: List all SMS and iMessage conversations and their messages (dump only)
 - Safari
-  - history: List all web history
-  - bookmarks: List all Safari bookmarks
-  - open_tabs: List open Safari tabs when backup was made
-  - recent_searches: Show Safari recent searches
-  - cookies: List all iOS cookies
+  - [safari.history](%5Bv4%5D-safari.history): List all web history
+  - [safari.bookmarks](%5Bv4%5D-safari.bookmarks): List all Safari bookmarks
+  - [safari.open_tabs](%5Bv4%5D-safari.open_tabs): List open Safari tabs when backup was made
+  - [safari.recent_searches](%5Bv4%5D-safari.recent_searches): Show Safari recent searches
+  - [safari.cookies](%5Bv4%5D-safari.cookies): List all iOS cookies
 
 ### Third-party reports (non-apple)
 - facebook
