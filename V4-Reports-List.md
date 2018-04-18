@@ -31,7 +31,7 @@ __Each report's associated online documentation can by clicking it's name.__
 - Messages
   - all: List all SMS and iMessage conversations, nesting items. This may be SLOW, it is recommended you use a JSON formatter along with this.
   - [messages.conversations](%5Bv4%5D-messages.conversations): List all SMS and iMessage conversations
-  - messages: List all SMS and iMessage messages in a conversation
+  - [messages.messages](%5Bv4%5D-messages.messages): List all SMS and iMessage messages in a conversation
   - conversations_full [deprecated]: List all SMS and iMessage conversations and their messages (dump only)
 - Safari
   - history: List all web history
