@@ -27,7 +27,7 @@ __Each report's associated online documentation can by clicking it's name.__
 - Photos
   - [photos.locations](%5Bv4%5D-photos.locations): List all photo geotag's GPS locations
 - Calendar
-  - events: List all calendar entries
+  - [calendar.events](%5Bv4%5D-calendar.events): List all calendar entries
 - Messages
   - all: List all SMS and iMessage conversations, nesting items. This may be SLOW, it is recommended you use a JSON formatter along with this.
   - conversations: List all SMS and iMessage conversations
