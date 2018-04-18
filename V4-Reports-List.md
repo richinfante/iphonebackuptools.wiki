@@ -23,8 +23,8 @@ __Each report's associated online documentation can by clicking it's name.__
   - [phone.speed_dial](%5Bv4%5D-phone.speed_dial): Show Speed dial contact information
   - [phone.voicemail](%5Bv4%5D-phone.voicemail): List all or extract voicemails on device
 - [notes](%5Bv4%5D-notes): List all iOS notes
-- camera
-  - locations: List all photo geotag's GPS locations
+- photos
+  - [photos.locations](%5Bv4%5D-photos.locations): List all photo geotag's GPS locations
 - calendar
   - events: List all calendar entries
 - messages
