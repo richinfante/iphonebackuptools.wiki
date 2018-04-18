@@ -8,7 +8,7 @@ This report gets information about apps installed for a backup
 {
   id: Number, // ID of the record
   first: String, // Contact's first name
-  last: "Foreman", // Contact's last name
+  last: String, // Contact's last name
   organization: String, // Organization
   phoneWork: String, // Work Phone (null if not present)
   phoneMobile: String, // Mobile Phone (null if not present)
