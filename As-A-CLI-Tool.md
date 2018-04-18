@@ -1,3 +1,6 @@
+__The V4 reports are not available yet, currently a work in progress on the `feature/report-groups` branch__
+
+
 ```bash
 # List all the backups on the system
 ibackuptool -l 
