@@ -6,7 +6,8 @@ To read more about the design decisions that went into v4, read [here](Report-v4
 Currently, the only exported function is the `run()` function, documented below. It returns a promise, which then resolves to the raw data.
 
 ## Library
-The library exposes the `run` function, which allows you to execute a report. It returns a promise which allows you to access the data from the report. ```js
+The library exposes the `run` function, which allows you to execute a report. It returns a promise which allows you to access the data from the report.
+```js
 /**
  * Public interface for the run function.
  *
