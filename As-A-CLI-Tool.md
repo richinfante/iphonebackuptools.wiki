@@ -2,6 +2,31 @@ __The V4 reports are not available yet, currently a work in progress on the `fea
 
 ## Running as a CLI Tool
 
+```
+  Usage: ibackuptool [options]
+
+  Options:
+
+    -V, --version               output the version number
+    -l, --list                  List Backups
+    -b, --backup <backup>       Backup ID
+    -d, --dir <directory>       Backup Directory (default: /Users/rich/Library/Application Support/MobileSync/Backup/)
+    -r, --report <report_type>  Select a report type. see below for a full list.
+    -i, --id <id>               Specify an ID for filtering certain reports
+    -f, --formatter <type>      Specify output format. default: table
+    -e, --extract <dir>         Extract data for commands. supported by: voicemail-files, manifest
+    -o, --output <path>         Specify an output directory for files to be written to.
+    -v, --verbose               Verbose debugging output
+        --filter <filter>       Filter output fo r individual reports. See the README for usage.
+        --join-reports          Join JSON reports together. (available for -f json or -f raw only!)
+        --no-color              Disable colorized output (default: true)
+        --dump                  alias for "--formatter raw"
+        --quiet                 quiet all messages, except for errors and raw output
+    -h, --help                  output usage information
+```
+
+## Examples
+
 ```bash
 # List all the backups on the system
 ibackuptool -l 
