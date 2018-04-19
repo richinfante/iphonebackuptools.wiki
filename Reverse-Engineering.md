@@ -6,7 +6,7 @@ This snippet will export all of the files in the backup.
 The top-level folders that are exported correspond to the individual app domains that are included in the backup.
 
 ```bash
-# V3.1+
+# v4+
 ibackuptool -b $UDID -r 'backup.files' --extract EXPORTED/
 
 # old versions
