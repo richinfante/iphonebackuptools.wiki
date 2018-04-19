@@ -2,8 +2,8 @@ This report lists all files in the backup manifest.
 - Name: `backup.files`
 - Parameters:
    - `backup` can be a string representing the backup ID, or a `Backup` instance.
-   - `extract` a local file path to extract files to.
-   - `filter` a filter to apply before extracting files. This is a simple check to see if the filter string is present in the filename or domain.
+   - `extract` _(optional)_ a local file path to extract files to.
+   - `filter` _(optional)_ a filter to apply before extracting files. This is a simple check to see if the filter string is present in the filename or domain.
 - Output: Array, composed of objects with the following fields:
 
 ```js
