@@ -1,7 +1,7 @@
 This report gets information about notes app notes.
 - Name: `notes`
 - Parameters
-  - `backup` can be a string representing the backup ID, or a `Backup3` instance.
+  - `backup` can be a string representing the backup ID, or a `Backup` instance.
 - Output: Array of Objects formatted like below.
 
 ```js

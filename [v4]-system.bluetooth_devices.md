@@ -1,7 +1,7 @@
 This report gets information bluetooth devices seen or paired to the target device.
 - Name: `system.bluetooth_devices`
 - Parameters
-  - `backup` can be a string representing the ID, or a `Backup3` instance.
+  - `backup` can be a string representing the ID, or a `Backup` instance.
 - Output: Array of objects, formatted like below.
 
 ```js

@@ -1,7 +1,7 @@
 This report gets information about apps installed for a backup
 - Name: `system.apps`
 - Parameters
-  - `backup` can be a string representing the ID, or a `Backup3` instance.
+  - `backup` can be a string representing the ID, or a `Backup` instance.
 - Output: Array of Objects formatted like below.
 
 ```js

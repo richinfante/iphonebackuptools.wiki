@@ -1,7 +1,7 @@
 This report gets location information about photos stored in the photos app
 - Name: `photos.locations`
 - Parameters
-  - `backup` can be a string representing the backup ID, or a `Backup3` instance.
+  - `backup` can be a string representing the backup ID, or a `Backup` instance.
 - Output: Array of Objects formatted like below.
 
 ```js

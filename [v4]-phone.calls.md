@@ -1,7 +1,7 @@
 This report gets information phone calls made by the device
 - Name: `phone.calls`
 - Parameters
-  - `backup` can be a string representing the ID, or a `Backup3` instance.
+  - `backup` can be a string representing the ID, or a `Backup` instance.
 - Output: Array of Objects formatted like below.
 
 ```js

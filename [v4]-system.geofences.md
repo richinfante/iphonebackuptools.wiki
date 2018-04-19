@@ -1,7 +1,7 @@
 This report gets information about geofences used by iOS
 - Name: `system.geofences`
 - Parameters
-  - `backup` can be a string representing the ID, or a `Backup3` instance.
+  - `backup` can be a string representing the ID, or a `Backup` instance.
 - Output: Array of objects, formatted like below.
 
 ```js

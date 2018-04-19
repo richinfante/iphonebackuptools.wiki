@@ -1,7 +1,7 @@
 This report gets information about messages for an iOS messages conversation.
 - Name: `messages.messages`
 - Parameters
-  - `backup` can be a string representing the backup ID, or a `Backup3` instance.
+  - `backup` can be a string representing the backup ID, or a `Backup` instance.
   - `id` Chat ID to extract messages from. see [messages.conversations](%5Bv4%5D-messages.conversations) chatId field.
 - Output: Array of Objects formatted like below.
 

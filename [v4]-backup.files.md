@@ -1,7 +1,7 @@
 This report lists all files in the backup manifest.
 - Name: `backup.files`
 - Parameters:
-   - `backup` can be a string representing the backup ID, or a `Backup3` instance.
+   - `backup` can be a string representing the backup ID, or a `Backup` instance.
 - Output: Array, composed of objects with the following fields:
 
 ```js

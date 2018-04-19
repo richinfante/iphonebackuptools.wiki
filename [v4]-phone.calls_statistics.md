@@ -1,7 +1,7 @@
 This report gets information about call statistics
 - Name: `phone.calls_statistics`
 - Parameters
-  - `backup` can be a string representing the backup ID, or a `Backup3` instance.
+  - `backup` can be a string representing the backup ID, or a `Backup` instance.
 - Output: Object formatted like below.
 
 The units of these are believed to be seconds.

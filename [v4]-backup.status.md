@@ -1,7 +1,7 @@
 This report gets status information about a specific backup.
 - Name: `backup.status`
 - Parameters
-  - `backup` can be a string representing the ID, or a `Backup3` instance.
+  - `backup` can be a string representing the ID, or a `Backup` instance.
 - Output: Object formatted like below.
 
 ```js
