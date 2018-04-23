@@ -81,7 +81,7 @@ bt.run('example.test')
 // reports.js
 
 // We must use the Group() object to declare groups.
-const { Group } = require('/Users/rich/Projects/iphonebackuptools/tools/index')
+const { Group } = require('ibackuptool')
 
 module.exports = {
     // "example" is a group containing the "test" report.
