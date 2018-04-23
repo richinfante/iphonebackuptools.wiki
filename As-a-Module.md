@@ -15,7 +15,23 @@ The library exposes the `run` function, which allows you to execute a report. It
  * @param {Object=} options - report options
  * @return {Promise.<Object>}
  */
-export function run(report, options)
+function run(report, options)
+
+/**
+ * Add an array of plugins to the plugins list.
+ * @param {Array<Object>} array contains array of plugin objects.
+ */
+function registerModule (array)
+
+/**
+ * Remove all non-default plugins.
+ */
+function clearModules()
+
+/**
+ * Get an object containing keys for all reports and groups.
+ */
+get modules()
 ```
 
 There are a few pre-defined options keys which may be accepted as part of the second run parameter. These key are documented in the individual report docs.
