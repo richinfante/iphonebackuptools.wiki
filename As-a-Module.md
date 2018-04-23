@@ -35,6 +35,12 @@ There are a few pre-defined options keys which may be accepted as part of the se
 ```js
 const bt = require('ibackuptool')
 
+// Register custom reporting modules.
+// See below for implementation
+bt.registerModule([
+  require('./reports')
+])
+
 // Call the backups.list report.
 bt.run('backups.list')
   .then(backups => {
@@ -59,3 +65,50 @@ bt.run('backup.info', { backup: '<backup id here>', raw: true })
     // Gives you the raw contents of the backup Info.plist file.
     console.log(content)
   })
+
+// Call the backup.info report.
+// You must provide a backup parameter to this module.
+// Most modules will require this.
+bt.run('example.test')
+  .then(content => {
+    // The content of the third party report we added above.
+    console.log(content)
+  })
+```
+
+### Report Module
+```js
+// reports.js
+
+// We must use the Group() object to declare groups.
+const { Group } = require('/Users/rich/Projects/iphonebackuptools/tools/index')
+
+module.exports = {
+    // "example" is a group containing the "test" report.
+    example: new Group({
+        test: {
+            version: 3,
+            name: 'example.test',
+            description: 'A test plugin',
+            requiresBackup: false,
+            
+            run: function(lib, opts) {
+                return new Promise((resolve, reject) => {
+                    resolve([{
+                        name: '1337',
+                    }, {
+                        name: 'test'
+                    }, {
+                        name: '12345'
+                    }])
+                })
+            },
+        
+            output: {
+                name: el => el.name
+            }
+        }
+    })
+}
+
+```
