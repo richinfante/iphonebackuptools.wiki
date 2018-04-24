@@ -1,6 +1,3 @@
-```
-
-
 ## Building a custom report.
 First, I'd recommend extracting the contents of interest that you would like to build your report on using the `backup.files` export function:
 
