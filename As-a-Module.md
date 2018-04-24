@@ -34,7 +34,7 @@ function clearModules()
 get modules()
 ```
 
-There are a few pre-defined options keys which may be accepted as part of the second run parameter. These key are documented in the individual report docs.
+There are a few pre-defined options keys which may be accepted as the second parameter for the `run(report, options)` function. These key are documented in the individual report docs.
 ```js
 {
   raw: Boolean, // Optional, allows you to get raw iOS data
