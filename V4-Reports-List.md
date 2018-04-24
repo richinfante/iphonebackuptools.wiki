@@ -3,7 +3,7 @@ __The V4 reports are not available yet, currently a work in progress on the `fea
 __Each report's associated online documentation can by clicking it's name.__
 
 - Backups
-   - [backup.list](%5Bv4%5D-backups.list): List of all backups
+   - [backups.list](%5Bv4%5D-backups.list): List of all backups
 
 - Backups
    - [backup.status](%5Bv4%5D-backup.status): Gets a backup's status
