@@ -41,7 +41,7 @@ There are a few pre-defined options keys which may be accepted as part of the se
   backup: String | Backup, // Backup ID or Backup instance for running, if required
   filter: String, // Filter string
   id: String, // Filter ID
-  extract: String // Allows extraction of files from the backup, if allowed.
+  extract: String // Filesystem extract dest. path. Allows extraction of files from the backup, if allowed.
 }
 
 ```
