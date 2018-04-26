@@ -41,27 +41,27 @@ __Each report's associated online documentation can by clicking it's name.__
   - [safari.cookies](%5Bv4%5D-safari.cookies): List all iOS cookies
 
 ### Third-party reports (non-apple)
-- facebook
+- Facebook
   - `facebook.profile`: Show Facebook Messenger user id
-  - facebook.messenger
-    - `facebook.messenger.friends`: Show Facebook Messenger friends
-- instagram
+  - `facebook.messenger.friends`: Show Facebook Messenger friends
+- Instagram
   - `instagram.profile`: Show Instagram profile/user data
   - `instagram.recent_searches`: Show Instagram recent searches coded data
   - `instagram.following_users_coded`: Show Instagram following users coded data
   - `instagram.fb_friends`: Show Instagram and Facebook friends data
-- gmail
+- Gmail
   - `gmail.accounts`: Show Gmail account(s) information
   - `gmail.shared_contacts`: Show Gmail account(s) shared contacts information
-- spotify: List associated Spotify account and its usage information
-- waze
+- Spotify
+  - `spotify.searches`: List associated Spotify account and its usage information
+- Waze
   - `waze.favorites`: List Waze app favorite places
   - `waze.places`: List Waze app places
   - `waze.recents`: List Waze app recent destinations
-- skype
+- Skype
   - `skype.accounts`: Show Skype accounts
   - `skype.calls`: Show Skype calls
-- viber
+- Viber
   - `viber.contacts`: List Viber contacts
   - `viber.calls`: List Viber calls
   - `viber.messages`: List Viber messages
