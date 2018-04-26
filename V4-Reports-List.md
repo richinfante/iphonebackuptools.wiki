@@ -42,22 +42,26 @@ __Each report's associated online documentation can by clicking it's name.__
 
 ### Third-party reports (non-apple)
 - facebook
-  - profile: Show Facebook Messenger user id
-  - messenger
-    - friends: Show Facebook Messenger friends
+  - facebook.profile: Show Facebook Messenger user id
+  - facebook.messenger
+    - facebook.messenger.friends: Show Facebook Messenger friends
 - instagram
-  - profile: Show Instagram profile/user data
-  - recent_searches: Show Instagram recent searches coded data
-  - following_users_coded: Show Instagram following users coded data
-  - fb_friends: Show Instagram and Facebook friends data
+  - instagram.profile: Show Instagram profile/user data
+  - instagram.recent_searches: Show Instagram recent searches coded data
+  - instagram.following_users_coded: Show Instagram following users coded data
+  - instagram.fb_friends: Show Instagram and Facebook friends data
 - gmail
-  - accounts: Show Gmail account(s) information
-  - shared_contacts: Show Gmail account(s) shared contacts information
+  - gmail.accounts: Show Gmail account(s) information
+  - gmail.shared_contacts: Show Gmail account(s) shared contacts information
 - spotify: List associated Spotify account and its usage information
 - waze
-  - favorites: List Waze app favorite places
-  - places: List Waze app places
-  - recents: List Waze app recent destinations
+  - waze.favorites: List Waze app favorite places
+  - waze.places: List Waze app places
+  - waze.recents: List Waze app recent destinations
 - skype
-  - accounts: Show Skype accounts
-  - calls: Show Skype calls
+  - skype.accounts: Show Skype accounts
+  - skype.calls: Show Skype calls
+- viber
+  - viber.contacts: List Viber contacts
+  - viber.calls: List Viber calls
+  - viber.messages: List Viber messages
