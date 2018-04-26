@@ -32,7 +32,7 @@ __Each report's associated online documentation can by clicking it's name.__
   - [messages.all](%5Bv4%5D-messages.all): List all SMS and iMessage conversations, nesting items. This may be **SLOW**, and is **ONLY** compatible with the JSON formatter.
   - [messages.conversations](%5Bv4%5D-messages.conversations): List all SMS and iMessage conversations
   - [messages.messages](%5Bv4%5D-messages.messages): List all SMS and iMessage messages in a conversation
-  - messages.conversations_full [deprecated]: List all SMS and iMessage conversations and their messages (dump only)
+  - `messages.conversations_full` [deprecated]: List all SMS and iMessage conversations and their messages (dump only)
 - Safari
   - [safari.history](%5Bv4%5D-safari.history): List all web history
   - [safari.bookmarks](%5Bv4%5D-safari.bookmarks): List all Safari bookmarks
@@ -42,26 +42,26 @@ __Each report's associated online documentation can by clicking it's name.__
 
 ### Third-party reports (non-apple)
 - facebook
-  - facebook.profile: Show Facebook Messenger user id
+  - `facebook.profile`: Show Facebook Messenger user id
   - facebook.messenger
-    - facebook.messenger.friends: Show Facebook Messenger friends
+    - `facebook.messenger.friends`: Show Facebook Messenger friends
 - instagram
-  - instagram.profile: Show Instagram profile/user data
-  - instagram.recent_searches: Show Instagram recent searches coded data
-  - instagram.following_users_coded: Show Instagram following users coded data
-  - instagram.fb_friends: Show Instagram and Facebook friends data
+  - `instagram.profile`: Show Instagram profile/user data
+  - `instagram.recent_searches`: Show Instagram recent searches coded data
+  - `instagram.following_users_coded`: Show Instagram following users coded data
+  - `instagram.fb_friends`: Show Instagram and Facebook friends data
 - gmail
-  - gmail.accounts: Show Gmail account(s) information
-  - gmail.shared_contacts: Show Gmail account(s) shared contacts information
+  - `gmail.accounts`: Show Gmail account(s) information
+  - `gmail.shared_contacts`: Show Gmail account(s) shared contacts information
 - spotify: List associated Spotify account and its usage information
 - waze
-  - waze.favorites: List Waze app favorite places
-  - waze.places: List Waze app places
-  - waze.recents: List Waze app recent destinations
+  - `waze.favorites`: List Waze app favorite places
+  - `waze.places`: List Waze app places
+  - `waze.recents`: List Waze app recent destinations
 - skype
-  - skype.accounts: Show Skype accounts
-  - skype.calls: Show Skype calls
+  - `skype.accounts`: Show Skype accounts
+  - `skype.calls`: Show Skype calls
 - viber
-  - viber.contacts: List Viber contacts
-  - viber.calls: List Viber calls
-  - viber.messages: List Viber messages
+  - `viber.contacts`: List Viber contacts
+  - `viber.calls`: List Viber calls
+  - `viber.messages`: List Viber messages
