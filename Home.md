@@ -2,8 +2,7 @@ The goal of this project is to create an open-source library for extracting data
 
 This provides much needed functionality to allow for recovery of lost pictures, sms conversations, and more which exist inside of an iOS Backup.
 
-- V4 API docs are located [here](V4-API) __(note: v4 is not yet available in master)__
+- V4 API docs are located [here](V4-API)
     - [V4 Reports List](V4-Reports-List)
-- V3 API docs are located [here](V3-API)
 
 - Reverse engineering notes are [here](Reverse-Engineering)
