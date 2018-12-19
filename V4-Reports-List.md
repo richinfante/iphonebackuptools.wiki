@@ -1,5 +1,3 @@
-__The V4 reports are not available yet, currently a work in progress on the `feature/report-groups` branch__
-
 __Each report's associated online documentation can by clicking it's name.__
 
 - Backups
