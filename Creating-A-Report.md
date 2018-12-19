@@ -11,7 +11,7 @@ Next, we can start with a basic module. This one doesn't do much, but it shows t
 
 module.exports = {
   /**
-   * The reporting API version. This should be set to 3.
+   * The reporting API version. This should be set to 4.
    */
   version: 4,
 
